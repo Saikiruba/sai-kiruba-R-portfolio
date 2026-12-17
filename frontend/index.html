@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Kiruba R — Developer Portfolio</title>
+  <link rel="stylesheet" href="/frontend/style.css" />
+</head>
+<body>
+  <!-- Ambient Background Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+  </div>
+
+  <!-- Glassmorphism Navigation -->
+  <header class="navbar glass-nav">
+    <a href="#home" class="brand">
+      <span class="brand-icon">&lt;/&gt;</span>
+      <span>SaiKiruba</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn-primary">Hire Me &#8599;</a>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero reveal">
+      <div class="hero-left">
+        <div class="eyebrow role-rotator">
+          <span>ROLE //</span>
+          <span id="typewriterText" class="typewriter-text"></span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+
+        <h1>
+          Hi, I’m <span class="accent-text">Sai Kiruba R</span><br />
+          I build things for the web.
+        </h1>
+
+        <p class="hero-desc" id="hero-objective">
+          Motivated and enthusiastic undergraduate seeking an entry-level opportunity to apply academic knowledge, technical skills, and problem-solving abilities while contributing effectively to organizational growth and continuous learning.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View My Work &#8599;</a>
+          <a href="#contact" class="btn-outline glass-btn">Get In Touch &#8595;</a>
+        </div>
+
+        <!-- Infinite Skills Marquee Ticker -->
+        <div class="marquee-wrap">
+          <span class="strip-label">INFINITE TECH STACK TICKER</span>
+          <div class="marquee">
+            <div class="marquee-track" id="skillsMarquee">
+              <span class="ticker-pill"><i style="--dot:#e34f26"></i>HTML5</span>
+              <span class="ticker-pill"><i style="--dot:#264de4"></i>CSS3</span>
+              <span class="ticker-pill"><i style="--dot:#f7df1e"></i>JavaScript</span>
+              <span class="ticker-pill"><i style="--dot:#3776ab"></i>Python</span>
+              <span class="ticker-pill"><i style="--dot:#5c6bc0"></i>C Language</span>
+              <span class="ticker-pill"><i style="--dot:#777bb4"></i>PHP &amp; MySQL</span>
+              <span class="ticker-pill"><i style="--dot:#217346"></i>MS Excel</span>
+              <span class="ticker-pill"><i style="--dot:#2b579a"></i>MS Word</span>
+              <span class="ticker-pill"><i style="--dot:#7c5cff"></i>English Typing</span>
+              <!-- Duplicate set for seamless infinite loop -->
+              <span class="ticker-pill"><i style="--dot:#e34f26"></i>HTML5</span>
+              <span class="ticker-pill"><i style="--dot:#264de4"></i>CSS3</span>
+              <span class="ticker-pill"><i style="--dot:#f7df1e"></i>JavaScript</span>
+              <span class="ticker-pill"><i style="--dot:#3776ab"></i>Python</span>
+              <span class="ticker-pill"><i style="--dot:#5c6bc0"></i>C Language</span>
+              <span class="ticker-pill"><i style="--dot:#777bb4"></i>PHP &amp; MySQL</span>
+              <span class="ticker-pill"><i style="--dot:#217346"></i>MS Excel</span>
+              <span class="ticker-pill"><i style="--dot:#2b579a"></i>MS Word</span>
+              <span class="ticker-pill"><i style="--dot:#7c5cff"></i>English Typing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="glow-orb"></div>
+        <div class="avatar-card glass-card">
+          <div class="avatar-initials">SK</div>
+          <span class="avatar-caption">Chidambaram, TN</span>
+        </div>
+
+        <div class="code-card glass-card">
+          <div class="code-header">
+            <span>&lt;/&gt; Code</span>
+            <span class="dot-green"></span>
+          </div>
+          <pre><code><span class="kw">const</span> developer = {
+  name: <span class="str">"Sai Kiruba R"</span>,
+  skills: [<span class="str">"C"</span>, <span class="str">"Python"</span>,
+           <span class="str">"HTML"</span>, <span class="str">"CSS"</span>,
+           <span class="str">"JavaScript"</span>],
+  degree: <span class="str">"M.Sc. CS"</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section reveal">
+      <div class="about-left">
+        <span class="eyebrow">ABOUT ME</span>
+        <h2>I’m passionate about<br />creating digital solutions</h2>
+        <p>
+          Pursuing M.Sc. Computer Science at Shrimati Indira Gandhi College, Tiruchirappalli (Bharathidasan University, 2025–2027) after completing B.Sc. Computer Science with 73% at Annamalai University.
+        </p>
+        <a href="#education" class="btn-outline glass-btn">View Academic Journey &#8594;</a>
+      </div>
+
+      <div class="stats-grid" id="stats-grid">
+        <div class="stat-item glass-card">
+          <div class="stat-icon">&#127891;</div>
+          <div>
+            <strong>2027</strong>
+            <span>M.Sc. CS (Pursuing)</span>
+          </div>
+        </div>
+        <div class="stat-item glass-card">
+          <div class="stat-icon">&lt;/&gt;</div>
+          <div>
+            <strong>73%</strong>
+            <span>B.Sc. Computer Science</span>
+          </div>
+        </div>
+        <div class="stat-item glass-card">
+          <div class="stat-icon">&#9733;</div>
+          <div>
+            <strong>84%</strong>
+            <span>HSC (12th) Grade</span>
+          </div>
+        </div>
+        <div class="stat-item glass-card">
+          <div class="stat-icon">&#10003;</div>
+          <div>
+            <strong>80%</strong>
+            <span>SSLC (10th) Grade</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section reveal">
+      <div class="section-center">
+        <span class="eyebrow">MY SKILLS</span>
+        <h2>Technologies I Master</h2>
+      </div>
+
+      <div class="skills-grid" id="skills-grid">
+        <!-- Populated dynamically from /api/profile -->
+      </div>
+    </section>
+
+    <!-- Projects & Highlights -->
+    <section id="projects" class="projects-section reveal">
+      <div class="section-center">
+        <span class="eyebrow">FEATURED PROJECTS</span>
+        <h2>Some of My Recent Work</h2>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Populated dynamically from /api/profile -->
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="edu-section reveal">
+      <div class="section-center">
+        <span class="eyebrow">EDUCATION &amp; CREDENTIALS</span>
+        <h2>Academic Timeline</h2>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card glass-card">
+          <span class="edu-year">2025 – 2027</span>
+          <h3>M.Sc. Computer Science</h3>
+          <p>Shrimati Indira Gandhi College, Tiruchirappalli · Bharathidasan University (Pursuing)</p>
+        </div>
+        <div class="edu-card glass-card">
+          <span class="edu-year">2021 – 2024</span>
+          <h3>B.Sc. Computer Science (73%)</h3>
+          <p>Shree Raghavendra Arts and Science College, Keezhamoongiladi · Annamalai University</p>
+        </div>
+        <div class="edu-card glass-card">
+          <span class="edu-year">2021 &amp; 2019</span>
+          <h3>HSC (84%) &amp; SSLC (80%)</h3>
+          <p>Nirmala Matric Higher Secondary School</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Footer Band -->
+    <section id="contact" class="contact-band reveal">
+      <div class="contact-col glass-card">
+        <span class="eyebrow">LET’S WORK TOGETHER</span>
+        <h2>Have a project in mind?</h2>
+        <p>
+          I’m always open to discussing entry-level roles, internships, and collaborative projects.
+        </p>
+        <button type="button" class="btn-primary" id="openContactBtn">Send a Message &#8599;</button>
+      </div>
+
+      <div class="quote-card glass-card">
+        <div class="quote-mark">&#8220;</div>
+        <p>
+          Analytical Thinking &amp; Problem Solving · Critical Thinking &amp; Decision Making · Adaptability &amp; Learning Agility · Time &amp; Priority Management.
+        </p>
+        <div class="quote-author">
+          <span class="author-avatar">SK</span>
+          <div>
+            <strong>Sai Kiruba R</strong>
+            <span>M.Sc. CS · Junior Grade English Typewriting (2022)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="follow-col glass-card">
+        <span class="eyebrow">FOLLOW ME</span>
+        <div class="social-row">
+          <a href="https://github.com/Saikiruba" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/sai-kiruba-117467289" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        </div>
+        <div class="contact-meta">
+          <a href="mailto:saikiruba2003@gmail.com">&#9993; saikiruba2003@gmail.com</a>
+          <a href="tel:+918438827992">&#9742; +91 8438827992</a>
+          <span>&#9679; Chidambaram, Tamil Nadu</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer glass-footer">
+    <span>&copy; 2026 Sai Kiruba R. All rights reserved.</span>
+    <span>Built with HTML, CSS, JS &amp; FastAPI</span>
+  </footer>
+
+  <!-- Contact Modal -->
+  <div class="modal-backdrop" id="contactModal" hidden>
+    <div class="modal-box glass-card">
+      <div class="modal-head">
+        <h3>Send a Message</h3>
+        <button type="button" class="close-btn" id="closeContactBtn">&times;</button>
+      </div>
+      <form id="contactForm">
+        <label>Your Name
+          <input type="text" id="senderName" required placeholder="Enter your name" />
+        </label>
+        <label>Your Email
+          <input type="email" id="senderEmail" required placeholder="you@example.com" />
+        </label>
+        <label>Subject
+          <input type="text" id="senderSubject" value="Opportunity / Project Inquiry" />
+        </label>
+        <label>Message
+          <textarea id="senderMessage" rows="4" required placeholder="Write your message..."></textarea>
+        </label>
+        <button type="submit" class="btn-primary full-width">Submit to Backend</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="/frontend/app.js"></script>
+</body>
+</html>
